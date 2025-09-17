@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Know about CSS selectors</title>
+    <style>
+        /* Class selctor */
+        .red {
+            background-color: blue;
+        }
+        /* ID selector */
+        #grey{
+            color: bisque;
+            background-color: brown;
+        }
+        /* Child selector */
+        span > p{
+                  color: rgb(215, 26, 199);
+                  background-color: aquamarine;
+
+        }
+        /* Descendant selectorn--> means div ke andar h1  ho chahe vo kise ke through bhi ho  */  
+    div h1{
+        color: chartreuse;
+    }
+     /* Universal selector --> means applied to evereyone  */
+     *{
+        margin: 0;
+     }
+    </style>
+</head>
+<body>
+    <div>Hello my beautiful world </div>
+    <!-- Class seklector -->
+    <div class="red">I am living the best life </div>
+    <!--  ID selector -->
+    <div id="grey">Be happy and spread happiness</div>
+     <!-- CHild selector -->
+     <span>
+        
+        <p>
+            I am learning about child selector.
+        </p>
+     </span>
+     <!-- Descendant selector -->
+     <div>
+        <span>
+            <h1> You have to work hard in this modern world</p></h1>
+        </span>
+     </div>
+    
+</body>
+</html>

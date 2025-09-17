@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lets make a box model using margin,padding, and borders</title>
+    <style>
+      .box{
+           color: aquamarine;
+           background-color: blue;
+      }
+       .box1{
+           color: brown;
+           background-color: chartreuse; 
+           /* Padding means gap will be developed from all the four sides from the corners of the background colors */
+
+           padding: 100px;
+           /* margin means gap will develop from the corners of the screen */
+            margin: 50px; 
+            /* border will outline the background color */
+            border: 3px solid black;
+            height: 100px;
+            box-sizing: border-box;
+            /* box sizing lagane se meaning is now my height is calculated including border+ padding */
+       }
+       .box2{
+        color: rgb(12, 233, 108);
+        background-color: rgb(51, 17, 221); 
+           /* Padding means gap will be developed from all the four sides from the corners of the background colors */
+
+           padding: 100px;
+           /* margin means gap will develop from the corners of the screen */
+            margin: 50px; 
+            /* border will outline the background color */
+            border: 5px solid pink;
+            height: 100px;
+            box-sizing: border-box;
+            /* box sizing lagane se meaning is now my height is calculated including border+ padding */
+        
+       }
+
+    </style>
+</head>
+<body>
+    <div class=" box box1"> Enjoy the coding journey</div>
+    <div class=" box box2"> Hekko to world from my side</div>
+    
+</body>
+</html>
+<!--  MARGIN COLLAPSE means betwwwn our two boxes the margin which is maximun will be apllied -->

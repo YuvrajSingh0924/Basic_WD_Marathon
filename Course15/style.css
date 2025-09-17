@@ -1,0 +1,8 @@
+/* This  is called external CSS */
+p{
+    color: blanchedalmond;
+    background-color: blue;
+}
+*{
+    margin: 0;
+}

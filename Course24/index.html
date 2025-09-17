@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css shadows and outlines</title>
+    <style>
+        .box {
+            border: 3px solid grey;
+            background-color: rgb(191, 255, 0);
+            color: rgb(255, 102, 0);
+            margin: 20px;
+            padding: 50px;
+            /* Yntax for box shadow is X Y Blur spread */
+            box-shadow: 5px 25px 10px 15px #d80808;
+            /* Lways take the help of INSPECT */
+
+        }
+        #shadow{
+            color: blue;
+            /* Will form the shadow behind the text */
+            text-shadow:2px 5px 4px #888888 ;
+            border: 2px solid black;
+            border-radius: 20px;
+            outline: 2px solid yellow;
+            /* The difference between border and outline is that boder andar hota hai whereas outline bahar hoti hai */
+
+
+            /* Ham border ke sath khel bhi sakte hai using outline offset */
+        }
+        span{
+            color: #d80808;
+            background-color: blue;
+            padding: 10px;
+            margin: 30px;
+            border: 5px solid greenyellow;
+            outline: 5px solid cyan;
+            border-radius: 2px;
+            box-shadow: 5px 5px 5px 15px darkblue;
+        }
+
+            
+    
+    </style>
+</head>
+
+<body>
+    <div class="box"> Now its time for shadows and outlines</div>
+    <p id="shadow">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad mollitia dolores veritatis similique
+        animi molestiae, amet omnis a voluptatem voluptatibus rem fugit ipsam error officia placeat eum deserunt porro.
+        Dolore velit veritatis vero dolorum, est facere praesentium fuga. Similique delectus ut porro ea esse ipsum.</p>
+
+        <span>Hello i am yuvraj      singh </span>
+
+
+
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nisi sint recusandae eaque qui modi saepe voluptas dolor quas mollitia, doloribus aut quo, odio est eligendi nostrum, delectus enim ad distinctio totam obcaecati officia nam?
+        </p>
+
+</body>
+
+</html>

@@ -1,0 +1,1 @@
+alert("Click ok to view the web page")
